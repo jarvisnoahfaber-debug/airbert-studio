@@ -371,3 +371,6 @@ body.is-offline .bottomnav { border-top-color: var(--bad); }
 
 .variant-thumb { width: 54px; height: 96px; object-fit: cover; border-radius: 8px; flex: none; background: var(--line); }
 .sub-line { display: block; }
+
+.archived summary { cursor: pointer; color: var(--muted, #667); padding: 8px 0; }
+label.check { display: flex; gap: 10px; align-items: center; padding: 6px 0; }
