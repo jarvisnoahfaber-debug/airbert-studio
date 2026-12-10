@@ -370,4 +370,4 @@ body.is-offline .bottomnav { border-top-color: var(--bad); }
 .media-grid .placeholder-video { font-size: 0.78rem; line-height: 1.35; }
 
 .variant-thumb { width: 54px; height: 96px; object-fit: cover; border-radius: 8px; flex: none; background: var(--line); }
-.block { display: block; }
+.sub-line { display: block; }
