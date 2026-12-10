@@ -374,3 +374,10 @@ body.is-offline .bottomnav { border-top-color: var(--bad); }
 
 .archived summary { cursor: pointer; color: var(--muted, #667); padding: 8px 0; }
 label.check { display: flex; gap: 10px; align-items: center; padding: 6px 0; }
+
+.syscheck { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 8px; }
+.syscheck li { display: block; font-size: 14px; line-height: 1.4; }
+.sc-ico { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; margin-right: 8px; font-size: 12px; font-weight: 700; color: #fff; }
+.sc-ok .sc-ico { background: #1d7a46; }
+.sc-warn .sc-ico { background: #b7791f; }
+.sc-bad .sc-ico { background: #b42318; }
